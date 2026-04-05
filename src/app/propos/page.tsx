@@ -64,7 +64,7 @@ export default function LandingPage() {
           title: "Fait Maison",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/bartender-working-club_23-2150497619.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/bartender-working-club_23-2150497619.jpg?_wi=3"
       mediaAnimation="blur-reveal"
       metricsAnimation="slide-up"
     />
