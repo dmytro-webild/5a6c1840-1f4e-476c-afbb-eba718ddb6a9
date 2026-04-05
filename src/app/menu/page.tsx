@@ -7,7 +7,7 @@ import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloating
 import ProductCardFour from '@/components/sections/product/ProductCardFour';
 import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
 
-export default function LandingPage() {
+export default function MenuPage() {
   return (
     <ThemeProvider
         defaultButtonVariant="text-shift"
@@ -25,28 +25,14 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarLayoutFloatingInline
       navItems={[
-        {
-          name: "Accueil",
-          id: "/",
-        },
-        {
-          name: "Menu",
-          id: "/menu",
-        },
-        {
-          name: "Avis",
-          id: "/avis",
-        },
-        {
-          name: "À propos",
-          id: "/propos",
-        },
-        {
-          name: "Contact",
-          id: "/contact",
-        },
+        { name: "Accueil", id: "/" },
+        { name: "Menu", id: "/menu" },
+        { name: "Avis", id: "/avis" },
+        { name: "À propos", id: "/propos" },
+        { name: "Contact", id: "/contact" },
       ]}
       brandName="La Table d’Yvonne"
+      button={{ text: "Réserver", href: "/contact" }}
     />
   </div>
 
@@ -57,48 +43,12 @@ export default function LandingPage() {
       gridVariant="bento-grid"
       useInvertedBackground={false}
       products={[
-        {
-          id: "p1",
-          name: "Traditionnel Breizh",
-          price: "14€",
-          variant: "Plat",
-          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=4",
-        },
-        {
-          id: "p2",
-          name: "Pizza Yvonne",
-          price: "12€",
-          variant: "Pizza",
-          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=5",
-        },
-        {
-          id: "p3",
-          name: "Far Breton Maison",
-          price: "6€",
-          variant: "Dessert",
-          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=6",
-        },
-        {
-          id: "p4",
-          name: "Entrée du Marché",
-          price: "8€",
-          variant: "Entrée",
-          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=7",
-        },
-        {
-          id: "p5",
-          name: "Plat du Jour",
-          price: "15€",
-          variant: "Plat",
-          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=8",
-        },
-        {
-          id: "p6",
-          name: "Café Gourmand",
-          price: "7€",
-          variant: "Dessert",
-          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=9",
-        },
+        { id: "p1", name: "Traditionnel Breizh", price: "14€", variant: "Plat", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg" },
+        { id: "p2", name: "Pizza Yvonne", price: "12€", variant: "Pizza", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg" },
+        { id: "p3", name: "Far Breton Maison", price: "6€", variant: "Dessert", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg" },
+        { id: "p4", name: "Entrée du Marché", price: "8€", variant: "Entrée", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg" },
+        { id: "p5", name: "Plat du Jour", price: "15€", variant: "Plat", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg" },
+        { id: "p6", name: "Café Gourmand", price: "7€", variant: "Dessert", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg" },
       ]}
       title="Notre Menu"
       description="Découvrez nos spécialités entre cuisine traditionnelle et pizzas généreuses."
@@ -114,24 +64,8 @@ export default function LandingPage() {
       title="Nos Pizza Artisanales"
       description="Pâte pétrie sur place chaque matin."
       products={[
-        {
-          id: "pz1",
-          name: "La Bretonne",
-          brand: "Spécialité",
-          price: "13€",
-          rating: 5,
-          reviewCount: "42",
-          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=10",
-        },
-        {
-          id: "pz2",
-          name: "La Forestière",
-          brand: "Classique",
-          price: "12€",
-          rating: 4,
-          reviewCount: "25",
-          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=11",
-        },
+        { id: "pz1", name: "La Bretonne", brand: "Spécialité", price: "13€", rating: 5, reviewCount: "42", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg" },
+        { id: "pz2", name: "La Forestière", brand: "Classique", price: "12€", rating: 4, reviewCount: "25", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg" },
       ]}
     />
   </div>
@@ -139,49 +73,9 @@ export default function LandingPage() {
   <div id="footer" data-section="footer">
       <FooterSimple
       columns={[
-        {
-          title: "Navigation",
-          items: [
-            {
-              label: "Accueil",
-              href: "/",
-            },
-            {
-              label: "Menu",
-              href: "/menu",
-            },
-            {
-              label: "Contact",
-              href: "/contact",
-            },
-          ],
-        },
-        {
-          title: "Pratique",
-          items: [
-            {
-              label: "19 Rue de la Creusée",
-              href: "#",
-            },
-            {
-              label: "22150 Saint-Carreuc",
-              href: "#",
-            },
-          ],
-        },
-        {
-          title: "Horaires",
-          items: [
-            {
-              label: "Ouvert tous les jours",
-              href: "#",
-            },
-            {
-              label: "Fermeture 21h",
-              href: "#",
-            },
-          ],
-        },
+        { title: "Navigation", items: [{ label: "Accueil", href: "/" }, { label: "Menu", href: "/menu" }, { label: "Contact", href: "/contact" }] },
+        { title: "Pratique", items: [{ label: "19 Rue de la Creusée" }, { label: "22150 Saint-Carreuc" }] },
+        { title: "Horaires", items: [{ label: "Ouvert tous les jours" }, { label: "Fermeture 21h" }] },
       ]}
       bottomLeftText="© 2024 La Table d’Yvonne"
       bottomRightText="Tous droits réservés"
