@@ -62,42 +62,42 @@ export default function LandingPage() {
           name: "Traditionnel Breizh",
           price: "14€",
           variant: "Plat",
-          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=4",
         },
         {
           id: "p2",
           name: "Pizza Yvonne",
           price: "12€",
           variant: "Pizza",
-          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=5",
         },
         {
           id: "p3",
           name: "Far Breton Maison",
           price: "6€",
           variant: "Dessert",
-          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=6",
         },
         {
           id: "p4",
           name: "Entrée du Marché",
           price: "8€",
           variant: "Entrée",
-          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=7",
         },
         {
           id: "p5",
           name: "Plat du Jour",
           price: "15€",
           variant: "Plat",
-          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=8",
         },
         {
           id: "p6",
           name: "Café Gourmand",
           price: "7€",
           variant: "Dessert",
-          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=9",
         },
       ]}
       title="Notre Menu"
@@ -121,7 +121,7 @@ export default function LandingPage() {
           price: "13€",
           rating: 5,
           reviewCount: "42",
-          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=10",
         },
         {
           id: "pz2",
@@ -130,7 +130,7 @@ export default function LandingPage() {
           price: "12€",
           rating: 4,
           reviewCount: "25",
-          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=11",
         },
       ]}
     />

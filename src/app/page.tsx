@@ -70,7 +70,7 @@ export default function LandingPage() {
           href: "/contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=1"
       mediaAnimation="slide-up"
     />
   </div>
@@ -87,7 +87,7 @@ export default function LandingPage() {
           descriptions: [
             "Des produits frais et de saison pour des plats savoureux.",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=2",
           imageAlt: "restaurant bistrot chic convivial",
         },
         {
@@ -96,7 +96,7 @@ export default function LandingPage() {
           descriptions: [
             "Une carte pensée pour tous les budgets entre 10 et 20€.",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/bartender-working-club_23-2150497619.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/bartender-working-club_23-2150497619.jpg?_wi=1",
           imageAlt: "portrait patronne restaurant accueillant",
         },
         {
@@ -189,7 +189,7 @@ export default function LandingPage() {
           category: "Recettes",
           title: "Les secrets de notre Far Breton",
           excerpt: "Découvrez l'histoire de cette recette familiale...",
-          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=3",
           authorName: "Yvonne",
           authorAvatar: "http://img.b2bpic.net/free-photo/bartender-working-club_23-2150497619.jpg",
           date: "15 janv. 2024",
@@ -199,7 +199,7 @@ export default function LandingPage() {
           category: "Vie locale",
           title: "Bienvenue à Saint-Carreuc",
           excerpt: "Une escale gourmande sur votre route de vacances.",
-          imageSrc: "http://img.b2bpic.net/free-photo/bartender-working-club_23-2150497619.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/bartender-working-club_23-2150497619.jpg?_wi=2",
           authorName: "Yvonne",
           authorAvatar: "http://img.b2bpic.net/free-photo/bartender-working-club_23-2150497619.jpg",
           date: "05 janv. 2024",

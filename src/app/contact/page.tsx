@@ -90,7 +90,7 @@ export default function LandingPage() {
           content: "Un parking gratuit est accessible juste en face.",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=13"
       mediaAnimation="slide-up"
       faqsAnimation="slide-up"
     />
