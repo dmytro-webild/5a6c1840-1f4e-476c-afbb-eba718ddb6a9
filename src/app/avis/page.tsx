@@ -107,7 +107,7 @@ export default function LandingPage() {
           quote: "Une équipe souriante, une ambiance conviviale, tout y est !",
           tag: "4.8/5",
           avatarSrc: "http://img.b2bpic.net/free-photo/smiling-man-suit-looking-camera_23-2148112202.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=12",
           imageAlt: "restaurant bistrot chic convivial",
         },
       ]}
