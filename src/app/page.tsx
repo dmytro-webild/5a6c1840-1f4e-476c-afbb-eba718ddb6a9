@@ -45,7 +45,7 @@ export default function LandingPage() {
       logoText="La Table d’Yvonne"
       description="Cuisine généreuse et accueil chaleureux au cœur de la Bretagne."
       buttons={[{ text: "Voir le menu", href: "/menu" }, { text: "Réserver", href: "/contact" }]}
-      imageSrc="http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=1"
       mediaAnimation="slide-up"
     />
   </div>
@@ -56,8 +56,8 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={false}
       features={[
-        { id: "f1", title: "Cuisine Maison", descriptions: ["Des produits frais et de saison pour des plats savoureux."], imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg" },
-        { id: "f2", title: "Prix Accessibles", descriptions: ["Une carte pensée pour tous les budgets entre 10 et 20€."], imageSrc: "http://img.b2bpic.net/free-photo/bartender-working-club_23-2150497619.jpg" },
+        { id: "f1", title: "Cuisine Maison", descriptions: ["Des produits frais et de saison pour des plats savoureux."], imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=2" },
+        { id: "f2", title: "Prix Accessibles", descriptions: ["Une carte pensée pour tous les budgets entre 10 et 20€."], imageSrc: "http://img.b2bpic.net/free-photo/bartender-working-club_23-2150497619.jpg?_wi=1" },
         { id: "f3", title: "Ambiance Conviviale", descriptions: ["Un accueil chaleureux dans une atmosphère familiale."], imageSrc: "http://img.b2bpic.net/free-photo/portrait-man-fashionable-clothes-posing_23-2148931631.jpg" },
       ]}
       title="Pourquoi venir ?"
@@ -97,8 +97,8 @@ export default function LandingPage() {
       title="Dernières actualités"
       description="Suivez la vie de votre bistrot breton préféré."
       blogs={[
-        { id: "b1", category: "Recettes", title: "Les secrets de notre Far Breton", excerpt: "Découvrez l'histoire de cette recette familiale...", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg", authorName: "Yvonne", authorAvatar: "http://img.b2bpic.net/free-photo/bartender-working-club_23-2150497619.jpg", date: "15 janv. 2024" },
-        { id: "b2", category: "Vie locale", title: "Bienvenue à Saint-Carreuc", excerpt: "Une escale gourmande sur votre route de vacances.", imageSrc: "http://img.b2bpic.net/free-photo/bartender-working-club_23-2150497619.jpg", authorName: "Yvonne", authorAvatar: "http://img.b2bpic.net/free-photo/bartender-working-club_23-2150497619.jpg", date: "05 janv. 2024" },
+        { id: "b1", category: "Recettes", title: "Les secrets de notre Far Breton", excerpt: "Découvrez l'histoire de cette recette familiale...", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=3", authorName: "Yvonne", authorAvatar: "http://img.b2bpic.net/free-photo/bartender-working-club_23-2150497619.jpg", date: "15 janv. 2024" },
+        { id: "b2", category: "Vie locale", title: "Bienvenue à Saint-Carreuc", excerpt: "Une escale gourmande sur votre route de vacances.", imageSrc: "http://img.b2bpic.net/free-photo/bartender-working-club_23-2150497619.jpg?_wi=2", authorName: "Yvonne", authorAvatar: "http://img.b2bpic.net/free-photo/bartender-working-club_23-2150497619.jpg", date: "05 janv. 2024" },
       ]}
     />
   </div>

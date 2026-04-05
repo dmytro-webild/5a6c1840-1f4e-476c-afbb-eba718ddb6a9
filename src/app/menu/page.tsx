@@ -43,12 +43,12 @@ export default function MenuPage() {
       gridVariant="bento-grid"
       useInvertedBackground={false}
       products={[
-        { id: "p1", name: "Traditionnel Breizh", price: "14€", variant: "Plat", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg" },
-        { id: "p2", name: "Pizza Yvonne", price: "12€", variant: "Pizza", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg" },
-        { id: "p3", name: "Far Breton Maison", price: "6€", variant: "Dessert", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg" },
-        { id: "p4", name: "Entrée du Marché", price: "8€", variant: "Entrée", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg" },
-        { id: "p5", name: "Plat du Jour", price: "15€", variant: "Plat", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg" },
-        { id: "p6", name: "Café Gourmand", price: "7€", variant: "Dessert", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg" },
+        { id: "p1", name: "Traditionnel Breizh", price: "14€", variant: "Plat", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=4" },
+        { id: "p2", name: "Pizza Yvonne", price: "12€", variant: "Pizza", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=5" },
+        { id: "p3", name: "Far Breton Maison", price: "6€", variant: "Dessert", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=6" },
+        { id: "p4", name: "Entrée du Marché", price: "8€", variant: "Entrée", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=7" },
+        { id: "p5", name: "Plat du Jour", price: "15€", variant: "Plat", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=8" },
+        { id: "p6", name: "Café Gourmand", price: "7€", variant: "Dessert", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=9" },
       ]}
       title="Notre Menu"
       description="Découvrez nos spécialités entre cuisine traditionnelle et pizzas généreuses."
@@ -64,8 +64,8 @@ export default function MenuPage() {
       title="Nos Pizza Artisanales"
       description="Pâte pétrie sur place chaque matin."
       products={[
-        { id: "pz1", name: "La Bretonne", brand: "Spécialité", price: "13€", rating: 5, reviewCount: "42", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg" },
-        { id: "pz2", name: "La Forestière", brand: "Classique", price: "12€", rating: 4, reviewCount: "25", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg" },
+        { id: "pz1", name: "La Bretonne", brand: "Spécialité", price: "13€", rating: 5, reviewCount: "42", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=10" },
+        { id: "pz2", name: "La Forestière", brand: "Classique", price: "12€", rating: 4, reviewCount: "25", imageSrc: "http://img.b2bpic.net/free-photo/fried-meat-with-potatoes-served-with-onions-tomatoes-greens_141793-1300.jpg?_wi=11" },
       ]}
     />
   </div>

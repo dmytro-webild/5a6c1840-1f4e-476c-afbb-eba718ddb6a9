@@ -44,7 +44,7 @@ export default function AboutPage() {
         { value: "4.8", title: "Note Google" },
         { value: "100%", title: "Fait Maison" },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/bartender-working-club_23-2150497619.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/bartender-working-club_23-2150497619.jpg?_wi=3"
       mediaAnimation="blur-reveal"
       metricsAnimation="slide-up"
     />
